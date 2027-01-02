@@ -37,7 +37,7 @@ archives:
 homebrew_casks:
   - name: vaku
     description: CLI that extends the official Vault client.
-    homepage: https://vaku.dev/
+    homepage: https://github.com/lingrino/vaku
     skip_upload: auto
     repository:
       owner: lingrino
@@ -49,7 +49,7 @@ homebrew_casks:
 nfpms:
   - id: vaku
     description: CLI that extends the official Vault client.
-    homepage: https://vaku.dev/
+    homepage: https://github.com/lingrino/vaku
     maintainer: "Sean Lingren <sean@lingren.com>"
     license: MIT
     formats:
