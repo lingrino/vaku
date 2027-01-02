@@ -1,5 +1,7 @@
 # Vaku
 
+**Archived:** I no longer maintain this project. Feel free to fork it or rewrite it.
+
 [![Vaku](www/assets/images/logo-vaku-sm.png?raw=true)](www/assets/logo-vaku-sm.png "Vaku")
 
 [![PkgGoDev](https://pkg.go.dev/badge/github.com/lingrino/vaku/v2/api)](https://pkg.go.dev/github.com/lingrino/vaku/v2/api)
